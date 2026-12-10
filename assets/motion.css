@@ -1,0 +1,67 @@
+/* BSO motion layer. Loops run only under html.m-live (set by motion.js); every loop starts at the static, complete state. See MOTION_GUIDELINES.md */
+:root{--m-step:.7s;--m-stagger:.14s;--m-ease:cubic-bezier(.16,1,.3,1)}
+::selection{background:#d5dfc9;color:var(--ink)}
+svg.brand-mark{width:42px;height:42px;overflow:visible;flex:none}
+.atlas-frame{position:relative}.atlas-frame>img{display:block;width:100%;height:auto}
+.hero-art .atlas-overlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.atlas-overlay .veil{fill:#f1efe5;opacity:0}
+.atlas-overlay .absence{fill:none;stroke:#9a5639;stroke-width:3;stroke-dasharray:9 8;opacity:.8}
+.atlas-overlay .observer{fill:#fffef9;stroke:#9a5639;stroke-width:5;opacity:0;offset-path:path("M0 530C100 455 200 390 330 345C460 300 600 262 699 249C768 234 826 242 827 288C830 372 722 468 590 550C430 650 180 764 0 748")}
+.atlas-overlay .pulse,.atlas-overlay .sampler{fill:none;stroke:#9a5639;stroke-width:3;opacity:0}
+.atlas-overlay .pulse{transform-origin:699px 249px}
+.path-symbol *,.chapter-symbol *,.brand-mark *{transform-box:view-box}
+.traveller{fill:#9a5639;opacity:0;offset-path:path("M15 83C38 83 33 49 50 49S63 14 85 14")}
+
+/* ── continuous loops ── */
+.m-live .brand-mark .c{stroke-dasharray:1 1;animation:m-redraw 9s ease-in-out infinite}
+.m-live .brand-mark .c2{animation-delay:.6s}.m-live .brand-mark .c3{animation-delay:1.2s}
+.m-live .brand-mark .tick{animation:m-blink 3s ease-in-out infinite}
+.m-live .atlas-overlay .observer{animation:m-orbit 14s linear infinite}
+.m-live .atlas-overlay .pulse{animation:m-pulse 3.5s ease-out infinite}
+.m-live .atlas-overlay .veil{animation:m-veil 8s ease-in-out infinite}
+.m-live .atlas-overlay .v2{animation-delay:1.3s}.m-live .atlas-overlay .v3{animation-delay:2.6s}.m-live .atlas-overlay .v4{animation-delay:3.9s}.m-live .atlas-overlay .v5{animation-delay:5.2s}.m-live .atlas-overlay .v6{animation-delay:6.5s}
+.m-live .atlas-overlay .sampler{animation:m-sample 12s steps(1,end) infinite}
+.m-live .atlas-overlay .absence{animation:m-march 2.4s linear infinite}
+.m-live .layer-top{animation:m-up 5s ease-in-out infinite}.m-live .layer-low{animation:m-down 5s ease-in-out infinite}
+.m-live .lens{animation:m-lens 9s ease-in-out infinite}
+.m-live .seen{animation:m-seen 9s ease-in-out infinite}
+.m-live .set-a{animation:m-a 6s ease-in-out infinite}.m-live .set-b{animation:m-b 6s ease-in-out infinite}.m-live .set-c{animation:m-c 6s ease-in-out infinite}
+.m-live .traveller{animation:m-travel 6s ease-in-out infinite}
+.m-live .branch{stroke-dasharray:3 5;animation:m-march 1.6s linear infinite}
+.m-live .gap-map svg path{stroke-dasharray:10 6;animation:m-march 1.4s linear infinite}
+.m-live .tier-arrow{animation:m-flow 2s ease-in-out infinite}.m-live .tier-arrow.both{animation-name:m-both}
+.m-live .tech-row::after{animation:m-measure 9s var(--m-ease) infinite;animation-delay:calc(var(--n)*1.2s);transform:scaleX(0)}
+.m-live .roadmap tbody td:first-child,.m-live .comparison tbody td:first-child{animation:m-stage 10s ease-in-out infinite;animation-delay:calc(var(--n)*1.5s)}
+.m-off,.m-off *,.m-off::after,.m-off *::after{animation-play-state:paused!important}
+
+/* One-time arrival for diagrams still below the fold. Faint, never absent. */
+.m-wait .m-item{opacity:.35;transform:translateY(14px)}
+.m-seq .m-item{transition:opacity var(--m-step) var(--m-ease),transform var(--m-step) var(--m-ease);transition-delay:calc(var(--i)*var(--m-stagger))}
+
+.tech-row{position:relative}.tech-row::after{content:'';position:absolute;left:20px;bottom:-1px;width:92px;height:2px;background:#bb765a;transform-origin:left}
+.roadmap tbody tr+tr td:first-child{border-left:2px dashed #829b80}
+.motion-toggle{position:fixed;right:14px;bottom:14px;z-index:5;font:600 12px/1 system-ui,sans-serif;color:var(--green);background:var(--white);border:1px solid var(--green);border-radius:3px;padding:9px 12px;cursor:pointer}
+
+@keyframes m-redraw{0%,12%,100%{stroke-dashoffset:0}55%{stroke-dashoffset:.55}}
+@keyframes m-blink{50%{opacity:.15}}
+@keyframes m-orbit{0%{offset-distance:0%;opacity:0}6%,94%{opacity:1}100%{offset-distance:100%;opacity:0}}
+@keyframes m-pulse{0%{opacity:.9;transform:scale(1)}80%,100%{opacity:0;transform:scale(2.8)}}
+@keyframes m-veil{0%,45%,100%{opacity:0}18%{opacity:.7}}
+@keyframes m-sample{0%{opacity:.9;transform:translate(0,0)}12%{opacity:.9;transform:translate(76px,0)}24%{opacity:.9;transform:translate(152px,0)}36%{opacity:.9;transform:translate(152px,134px)}48%{opacity:.9;transform:translate(76px,134px)}60%{opacity:.9;transform:translate(0,134px)}72%{opacity:.9;transform:translate(-76px,134px)}84%{opacity:.9;transform:translate(-76px,0)}}
+@keyframes m-march{to{stroke-dashoffset:-32}}
+@keyframes m-up{50%{transform:translateY(-8px)}}
+@keyframes m-down{50%{transform:translateY(8px)}}
+@keyframes m-lens{25%{transform:translate(-18px,2px)}50%{transform:translate(-14px,20px)}75%{transform:translate(4px,16px)}}
+@keyframes m-seen{30%,70%{fill:#cb9277}}
+@keyframes m-a{50%{transform:translate(8px,5px)}}
+@keyframes m-b{50%{transform:translate(-8px,5px)}}
+@keyframes m-c{50%{transform:translateY(-8px)}}
+@keyframes m-travel{0%{offset-distance:0%;opacity:0}12%,82%{opacity:1}100%{offset-distance:100%;opacity:0}}
+@keyframes m-flow{50%{transform:translateY(6px)}}
+@keyframes m-both{50%{transform:scaleY(1.5)}}
+@keyframes m-measure{0%{transform:scaleX(0);opacity:1}18%,60%{transform:scaleX(1);opacity:1}80%,100%{transform:scaleX(1);opacity:0}}
+@keyframes m-stage{0%,24%,100%{background-color:transparent}12%{background-color:#e3eadc}}
+
+@media(max-width:800px){.tech-row::after{left:16px;width:66px}}
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}.path:hover{transform:none}}
+@media print{.m-wait .m-item{opacity:1;transform:none}.motion-toggle{display:none}}
