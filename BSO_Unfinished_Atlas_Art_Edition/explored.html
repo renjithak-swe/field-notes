@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Independent work | Blind Spot Observatory</title>
+    <meta content="The engineering foundation, architecture overview and published geospatial research." name="description" />
+    <meta content="#f7f6ef" name="theme-color" />
+    <link href="style.css?v=20261210-visual-edition-03" rel="stylesheet" />
+    <link href="assets/logo.svg" rel="icon" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="index.html">
+          <img alt="" class="brand-mark" height="42" src="assets/logo.svg" width="42" />
+          <span>Blind Spot Observatory<small>Independent exploration · Renjitha K</small></span>
+        </a>
+        <nav aria-label="Main navigation" class="nav">
+          <a href="index.html">Overview</a>
+          <a aria-current="page" href="explored.html">01 · Built</a>
+          <a href="experiments.html">02 · Experiments</a>
+          <a href="discussions.html">03 · Co-design</a>
+          <a href="roadmap.html">04 · Roadmap</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <section class="subhero art-subhero">
+        <a class="crumb" href="index.html">← Overview</a>
+        <div class="eyebrow">01 · Independent work</div>
+        <h1>What I independently explored &amp; built</h1>
+        <p class="lead">
+          A research and engineering exploration of how environmental observations can be discovered,
+          understood, compared and questioned.
+        </p>
+        <img alt="" class="chapter-symbol" height="124" src="assets/layers.svg" width="124" />
+      </section>
+
+      <section class="section">
+        <div class="section-label"><span class="eyebrow">The project</span></div>
+        <div class="split">
+          <div>
+            <h2>It started with curiosity</h2>
+            <p>
+              I started BSO with a simple question: how do different observation systems show the same
+              place, and what remains outside their view?
+            </p>
+            <p>
+              That question led me to explore satellite sensing, geospatial representations, scientific
+              uncertainty and different ways of knowing. Alongside the interactive concept prototype, I
+              developed a software implementation to investigate how these ideas could translate into a
+              working system.
+            </p>
+            <h3>From concept to implementation</h3>
+            <p>The implementation explores:</p>
+            <ul class="checklist">
+              <li>Satellite discovery across Sentinel-1, Sentinel-2 and Landsat.</li>
+              <li>Sensor characteristics, evidence registration and provenance.</li>
+              <li>Spatial missingness, temporal gaps and sensing limitations.</li>
+              <li>Reproducible vegetation-index processing and measurement compatibility.</li>
+              <li>Scientific, artistic, ecological and situated perspectives.</li>
+              <li>Contribution pathways, collaborative inquiry and observation proposals.</li>
+              <li>Consent, review dialogue, access control and withdrawal.</li>
+            </ul>
+            <p>
+              Automated testing, continuous integration, security checks and reproducible processing
+              support the engineering foundation.
+            </p>
+          </div>
+          <div class="panel">
+            <h3>Architecture at a glance</h3>
+            <div aria-label="Four-tier architecture design overview" class="tiers" role="group">
+              <div class="tier"><b>01 · Experience</b>React / TypeScript · MapLibre</div>
+              <div aria-hidden="true" class="tier-arrow">↓</div>
+              <div class="tier"><b>02 · Application</b>FastAPI · evidence, sensor and inquiry modules</div>
+              <div aria-hidden="true" class="tier-arrow">↓</div>
+              <div class="tier"><b>03 · Data &amp; processing</b>PostgreSQL / PostGIS · Python geospatial processing</div>
+              <div aria-hidden="true" class="tier-arrow">↕</div>
+              <div class="tier"><b>04 · External sources</b>STAC catalogues · public satellite assets</div>
+            </div>
+            <p class="caption" style="margin-top: 14px">
+              Design overview, based on earlier engineering work; not a current deployment or verified inventory.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-label"><span class="eyebrow">Explore implementation</span></div>
+        <div class="article-list">
+          <a class="article" href="https://github.com/renjithak-swe/field-notes">
+            <div>
+              <h3>GitHub repository ↗</h3>
+              <p>Source code, implemented capabilities and local setup instructions.</p>
+            </div>
+            <span aria-hidden="true" class="arrow">↗</span>
+          </a>
+          <a class="article" href="https://github.com/renjithak-swe/field-notes/actions">
+            <div>
+              <h3>Engineering evidence ↗</h3>
+              <p>Automated tests and continuous integration.</p>
+            </div>
+            <span aria-hidden="true" class="arrow">↗</span>
+          </a>
+          <a class="article" href="reference/architecture.html#system">
+            <div>
+              <h3>Architecture reference ↗</h3>
+              <p>System design, technical decisions, alternatives and trade-offs.</p>
+            </div>
+            <span aria-hidden="true" class="arrow">↗</span>
+          </a>
+        </div>
+
+        <div class="note">
+          <h3>Where this stands</h3>
+          <p>
+            The implementation demonstrates technical feasibility, not a finished observatory. Scientific
+            validation, artistic direction, community participation and governance remain open to
+            collaborative investigation with LAS and willing participants.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-label"><span class="eyebrow">Engineering stack</span></div>
+        <h2>Technologies explored</h2>
+        <p class="small">Final versions and implemented capabilities will be verified against the repository before publication.</p>
+        <div>
+          <span class="pill">React</span>
+          <span class="pill">TypeScript</span>
+          <span class="pill">MapLibre</span>
+          <span class="pill">FastAPI</span>
+          <span class="pill">Python</span>
+          <span class="pill">PostgreSQL</span>
+          <span class="pill">PostGIS</span>
+          <span class="pill">STAC</span>
+          <span class="pill">COG</span>
+          <span class="pill">Raster processing</span>
+          <span class="pill">TiTiler (design option)</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-label"><span class="eyebrow">Independent research</span></div>
+        <h2>What the research has taught me</h2>
+        <p>
+          These published studies examine the representation, meaning and comparability of environmental
+          observations. They inform the technical choices in BSO without establishing that a particular
+          community workflow has been validated.
+        </p>
+        <div class="article-list">
+          <a class="article" href="https://renjithak-swe.github.io/writing/geospatial-data-formats/">
+            <div>
+              <div class="eyebrow">Geospatial formats · 1 Dec 2026</div>
+              <h3>One Earth, Many Representations: Why Geospatial Data Needs More Than One Format</h3>
+              <p>How raster, vector and multidimensional data formats preserve different aspects of the world — and what can be lost in conversion.</p>
+            </div>
+            <span aria-hidden="true" class="arrow">↗</span>
+          </a>
+          <a class="article" href="https://renjithak-swe.github.io/writing/beyond-matching-field-names/">
+            <div>
+              <div class="eyebrow">Interoperability · 29 Nov 2026</div>
+              <h3>Beyond Matching Field Names: Semantic Interoperability in Environmental Data</h3>
+              <p>Why matching units and field names is insufficient without measurement context and semantics.</p>
+            </div>
+            <span aria-hidden="true" class="arrow">↗</span>
+          </a>
+          <a class="article" href="https://renjithak-swe.github.io/writing/beyond-correlation-cross-sensor-disagreement/">
+            <div>
+              <div class="eyebrow">Scientific reproducibility · 25 Nov 2026</div>
+              <h3>Beyond Correlation: Diagnosing the Causes of Cross-Sensor Disagreement in Earth Observation</h3>
+              <p>A Sentinel-2 and Landsat NDVI comparison investigating how processing and sensor differences affect agreement.</p>
+            </div>
+            <span aria-hidden="true" class="arrow">↗</span>
+          </a>
+          <!-- Add future published raster articles here only after verifying their URLs. -->
+        </div>
+      </section>
+      <div class="page-end">
+        <a href="index.html">← Overview</a>
+        <a href="experiments.html">What technology misses →</a>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <img alt="" class="foot-mark" height="30" src="assets/logo.svg" width="30" />
+        <p>
+          Blind Spot Observatory · Independent research and engineering exploration.<br />
+          Inspired by the LAS challenge; not an official Mozilla or LAS project.
+        </p>
+        <a href="https://renjithak-swe.github.io/">Renjitha K · Portfolio ↗</a>
+        <span class="edition-marker">The Unfinished Atlas · Visual edition 03</span>
+      </div>
+    </footer>
+  </body>
+</html>
